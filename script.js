@@ -50,30 +50,30 @@ function playRound() {
 }
 
 //The game logic calling all five rounds and displaying the opening and ending screen
-function startGame() {
-  console.log(`\n------------------------------------------
-    \n⚔️ Welcome to Rock, Paper, Scissors: Console Clash! ⚔️
-\n------------------------------------------
-\nThis is a 5-round battle against Mo our pro bot.
-\n\nEnter 'rock', 'paper', or 'scissors' when prompted.
-\nLoading game engine...
-\nThe game will start momentarily. Prepare your move!
-\nGood luck, and may the best hand win!
-\n------------------------------------------`);
+// function startGame() {
+//   console.log(`\n------------------------------------------
+//     \n⚔️ Welcome to Rock, Paper, Scissors: Console Clash! ⚔️
+// \n------------------------------------------
+// \nThis is a 5-round battle against Mo our pro bot.
+// \n\nEnter 'rock', 'paper', or 'scissors' when prompted.
+// \nLoading game engine...
+// \nThe game will start momentarily. Prepare your move!
+// \nGood luck, and may the best hand win!
+// \n------------------------------------------`);
 
-  for (let i = 0; i < 5; i++) playRound();
-  playerScore == computerScore
-    ? (winner = "It was a draw")
-    : playerScore > computerScore
-    ? (winner = "You")
-    : (winner = "Mo");
+//   for (let i = 0; i < 5; i++) playRound();
+//   playerScore == computerScore
+//     ? (winner = "It was a draw")
+//     : playerScore > computerScore
+//     ? (winner = "You")
+//     : (winner = "Mo");
 
-  console.log(`\n------------------------------------------\nGame Ended!\n------------------------------------------
-`);
-  console.log(
-    `Your Score: ${playerScore}\nMo's Score: ${computerScore}\n\nWinner: ${winner}`
-  );
-}
+//   console.log(`\n------------------------------------------\nGame Ended!\n------------------------------------------
+// `);
+//   console.log(
+//     `Your Score: ${playerScore}\nMo's Score: ${computerScore}\n\nWinner: ${winner}`
+//   );
+// }
 
 //Invoke the game
 startGame();
