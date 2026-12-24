@@ -1,38 +1,133 @@
 @import url(./reset.css);
 
 body {
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    background-color: whitesmoke;
-    padding: 1rem;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-color: whitesmoke;
 }
 
-.choice-cards {
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
+.root {
+  width: 85%;
+  margin: 0 auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  justify-content: center;
 }
 
+.display {
+  background-color: rgb(237, 229, 74);
+  padding: 1.75rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.win-bg {
+  background-color: rgb(123, 198, 9);
+}
+
+.lose-bg {
+  background-color: rgb(180, 19, 19);
+}
+
+.tie-bg {
+  background-color: rgb(205, 204, 118);
+}
+
+.display,
 .card {
-    padding: 1.5rem;
-    background-color: white;
-    border-radius: 10px;
-    --shadow-color: 220deg 30% 8%;
-    box-shadow:
+  --shadow-color: 220deg 30% 8%;
+  box-shadow:
     0 1px 2px -1px hsl(var(--shadow-color) / 0.14),
-    0 4px 10px -2px hsl(var(--shadow-color) / 0.10),
+    0 4px 10px -2px hsl(var(--shadow-color) / 0.1),
     0 16px 32px -6px hsl(var(--shadow-color) / 0.12);
 }
 
+.choice-details {
+  display: flex;
+  gap: 1rem;
+}
+
+.icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.computer-choice > img {
+  order: 1;
+}
+
+.computer-details {
+  text-align: right;
+}
+
+.player {
+  font-size: 0.65rem;
+}
+
+.choice {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+.score {
+  display: flex;
+  gap: 0.125rem;
+}
+
+.computer-score {
+  float: right;
+}
+
+.score-cell {
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: rgb(165, 142, 116);
+}
+
+.score-add {
+  background-color: rgb(47, 29, 7);
+}
+
+.result {
+  font-size: 1.125rem;
+  font-weight: 550;
+  text-align: center;
+}
+
+.choice-cards {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card {
+  flex: 1;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.card:hover {
+  background-color: rgb(237, 229, 74);
+}
+
+.card:active {
+  background-color: rgb(205, 204, 118);
+}
+
 .card img {
-    width: 300px;
+  width: 300px;
 }
 
 .card p {
-    font-size: 1.25rem;
-    font-weight: 500;
-    text-align: center;
+  font-size: 1.25rem;
+  font-weight: 500;
+  text-align: center;
 }
