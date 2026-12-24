@@ -63,6 +63,7 @@ function announceWinner(player) {
   choiceCards.forEach((item) => {
     item.removeEventListener("click", playRound);
     item.classList.add("card-disabled");
+    item.style.cursor = "default"
   });
 }
 
